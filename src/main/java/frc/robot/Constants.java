@@ -12,8 +12,12 @@ package frc.robot;
  * <p>It is advised to statically import this class (or one of its inner classes) wherever the
  * constants are needed, to reduce verbosity.
  */
+
 public final class Constants {
   public static class OperatorConstants {
     public static final int kDriverControllerPort = 0;
+  }
+  public static class MecanumConstants{
+    public static final int bl_canID = 0, br_canID=0, fr_canID=0, fl_canID=0; 
   }
 }
